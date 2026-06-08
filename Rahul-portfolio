@@ -1,0 +1,133 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rahul Kumar Verma | Portfolio</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 50px 20px;
+    background: linear-gradient(to right, #2563eb, #1e3a8a);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+nav {
+    text-align: center;
+    background: #1e293b;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 30px;
+    margin: 20px;
+    background: #1e293b;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #38bdf8;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    padding: 10px;
+    background: #334155;
+    margin: 8px 0;
+    border-radius: 5px;
+}
+
+.contact p {
+    margin: 8px 0;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #020617;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Rahul Kumar Verma</h1>
+    <p>Mechanical Engineer | GATE AIR 146</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a passionate Mechanical Engineer with strong technical knowledge in core engineering.
+        I secured All India Rank 146 in GATE, demonstrating strong analytical and problem-solving skills.
+        I am focused on building a successful career in core mechanical engineering and design.
+    </p>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+    <ul>
+        <li>Diploma in Mechanical Engineering</li>
+        <li>B.Tech in Mechanical Engineering</li>
+    </ul>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>AutoCAD</li>
+        <li>SolidWorks</li>
+        <li>CATIA</li>
+        <li>Mechanical Design</li>
+    </ul>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p><strong>📞 Mobile:</strong> 7379083542</p>
+    <p><strong>📧 Email:</strong> rahulverma98302@gmail.com</p>
+</section>
+
+<footer>
+    <p>© 2026 Rahul Kumar Verma | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
